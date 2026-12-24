@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre estrellas y recuerdos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="cieloPixel" aria-hidden="true"></canvas>
+
+    <!-- Música instrumental de fondo -->
+    <audio id="musicaFondo" loop preload="auto">
+        <source src="assets/audio/golden-hour-instrumental.mp4" type="audio/mp4">
+    </audio>
+
+
+    <main id="app">
+        <section class="bosque" id="bosque" aria-label="Bosque nocturno con lluvia de estrellas">
+            <div class="bosque-vignette" aria-hidden="true"></div>
+            <div class="bosque-texto">
+                <p class="bosque-eyebrow">Una pequeña sorpresa para María</p>
+                <h1>Entre estrellas<br>y recuerdos</h1>
+                <p class="bosque-subtitulo">Hay momentos que brillan incluso en la noche.</p>
+                <button id="abrirCarta">Descubrir mi sorpresa</button>
+            </div>
+            <div class="bosque-sueno" aria-hidden="true"></div>
+
+        </section>
+
+        <div class="carta-escena oculto" id="cartaEscena">
+            <section class="carta" id="carta">
+                <h2>Querida María...</h2>
+                <div class="voz-carta">
+                    <p class="voz-etiqueta">Una parte de esta sorpresa, con mi propia voz</p>
+                    <audio id="audioCarta" controls preload="metadata">
+                        <source src="assets/audio/voz_edgar.m4a" type="audio/mp4">
+                        Tu navegador no puede reproducir este audio.
+                    </audio>
+                </div>
+                <div id="contenidoCarta"></div>
+            </section>
+            <button class="personaje-carta" id="personajeCarta" type="button" aria-label="Pulsa para que el personaje te salude" title="¡Salúdame!"><span class="sprite-personaje" aria-hidden="true"></span></button>
+        </div>
+    </main>
+
+    <script src="script.js?v=happyhearts1"></script>
+</body>
+</html>
